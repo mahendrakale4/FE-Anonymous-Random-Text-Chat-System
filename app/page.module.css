@@ -1,0 +1,136 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 560px;
+  height: 90vh;
+  max-height: 800px;
+}
+
+.header {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent), #ff6b81);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.startBtn,
+.skipBtn,
+.endBtn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.startBtn {
+  background: var(--green);
+  color: #111;
+}
+
+.endBtn {
+  background: #d32f2f;
+  color: white;
+}
+
+.skipBtn {
+  background: #1976d2;
+  color: white;
+}
+
+.startBtn:hover,
+.skipBtn:hover,
+.endBtn:hover {
+  opacity: 0.85;
+}
+
+.startBtn:active,
+.skipBtn:active,
+.endBtn:active {
+  transform: scale(0.98);
+}
+
+.startBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Name entry screen */
+
+.nameContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.nameForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.nameLabel {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.nameInput {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.nameInput:focus {
+  border-color: var(--accent);
+}
+
+.nameInput::placeholder {
+  color: var(--text-muted);
+}

@@ -1,0 +1,50 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.label strong {
+  color: var(--accent);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.idle .dot {
+  background: var(--text-muted);
+}
+
+.searching .dot {
+  background: var(--yellow);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.connected .dot {
+  background: var(--green);
+}
+
+.disconnected .dot {
+  background: var(--accent);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
